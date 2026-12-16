@@ -8,7 +8,6 @@ Open to remote opportunities.
 - **[pisolino](https://github.com/tonanywhere/pisolino)**: puts idle AI coding agents (Codex, Claude, OMP, Pi, OpenCode) to sleep and wakes the same session with a keypress.
 - **[omp-handoff-switch](https://github.com/tonanywhere/omp-handoff-switch)**: OMP plugin to configure which model role will process handoff compactions.
 - **[my-favorite-prompts](https://github.com/tonanywhere/my-favorite-prompts)**: personal AI workspace for prompts, agents, skills, etc.
-- **[ig-persona](https://github.com/tonanywhere/ig-persona)**: human + LLM collaboration template for Instagram content creation using AI agents.
 
 ### Contributions
 - **[akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)**: merged PRs
